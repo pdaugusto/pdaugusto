@@ -9,6 +9,10 @@
 </p>
 
 <p align="center">
+  <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&size=16&duration=2800&pause=900&color=FF5A1F&center=true&vCenter=true&width=520&lines=crio+sites+que+vendem;construo+sistemas+e+CRMs;automatizo+tudo+com+IA;programo+robôs+com+ROS+2" alt="crio sites · construo sistemas · automatizo com IA · programo robôs" />
+</p>
+
+<p align="center">
   <a href="https://github.com/pdaugusto?tab=repositories"><img src="https://img.shields.io/badge/Repositórios-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="Repositórios" /></a>
   <a href="https://github.com/GIPAR"><img src="https://img.shields.io/badge/GIPAR-0d1117?style=for-the-badge&logo=ros&logoColor=white" alt="GIPAR" /></a>
 </p>
@@ -56,6 +60,34 @@
 | **[Smart Camaro](https://github.com/GIPAR/noblecamaro)** | Veículo autônomo de entrega. Direção Ackermann, ROS 2 e Gazebo. |
 | **[NARA](https://github.com/GIPAR/noblenara)** | Primeira cadeira de rodas autônoma do Brasil. Navegação e mapeamento. |
 | **[Waypoint Navigator](https://github.com/pdaugusto/waypoint_navigator)** | Navegação por waypoints com ROS 2 e Nav2. |
+
+<br>
+
+### 🔥 Agora
+
+- 🐉 **Draken** · agência de sites com identidade, do layout ao deploy
+- 🕴️ **El Patrón** · orquestrador de agentes de IA com cara de jogo em pixel art
+- 🚗 **Smart Camaro** · portando o controle do robô pra ESP32
+
+<br>
+
+### 📊 GitHub
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=pdaugusto&show_icons=true&hide_border=true&bg_color=0d1117&title_color=FF5A1F&icon_color=FF5A1F&text_color=c9d1d9&count_private=true&locale=pt-br" alt="Estatísticas" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pdaugusto&layout=compact&hide_border=true&bg_color=0d1117&title_color=FF5A1F&text_color=c9d1d9&locale=pt-br" alt="Linguagens" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=pdaugusto&hide_border=true&background=0d1117&ring=FF5A1F&fire=FF5A1F&currStreakLabel=FF5A1F&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&stroke=30363d&locale=pt_BR" alt="Sequência de contribuições" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pdaugusto/pdaugusto/output/snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/pdaugusto/pdaugusto/output/snake.svg" alt="Cobrinha comendo as contribuições" />
+  </picture>
+</p>
 
 <br>
 
