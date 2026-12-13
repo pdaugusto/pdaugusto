@@ -63,6 +63,7 @@
 | **[Smooth Teleop](https://github.com/pdaugusto/ros2-smooth-teleop)** | Teleoperador ROS 2 com GUI — joystick/teclado, perfis de velocidade e rampa de aceleração. Nasceu na NARA. |
 | **[Depth Viz](https://github.com/pdaugusto/ros2-depth-viz)** | Profundidade ZED (float32) convertida em RGB colorizado para dashboards web. Do Smart Camaro. |
 | **[Noble Config](https://github.com/pdaugusto/noble-config)** | Dashboard que aplica configs da simulação direto no código-fonte, com backup e restauração. |
+| **[ECHOES](https://github.com/pdaugusto/echoes)** | Museu espacial 3D interativo sobre o rover Opportunity · NASA Space Apps 2026. React, Three.js e WebGL. |
 
 <br>
 
