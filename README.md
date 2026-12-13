@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/typing.svg" alt="do circuito ao código · Engenharia Elétrica no IFBA · robótica e automação no GIPAR · Python, ROS 2 e Web" />
+  <img src="assets/typing.svg" alt="Do circuito ao código · Engenharia Elétrica no IFBA · Robótica e automação no GIPAR · Python, ROS 2 e Web" />
 </p>
 
 <p align="center">
