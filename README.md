@@ -74,7 +74,7 @@
 ### 📊 GitHub
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=pdaugusto&show_icons=true&hide_border=true&bg_color=0d1117&title_color=FF5A1F&icon_color=FF5A1F&text_color=c9d1d9&count_private=true&locale=pt-br" alt="Estatísticas" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=pdaugusto&show_icons=true&hide_border=true&bg_color=0d1117&title_color=FF5A1F&icon_color=FF5A1F&text_color=c9d1d9&count_private=true&hide_rank=true&locale=pt-br" alt="Estatísticas" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pdaugusto&layout=compact&hide_border=true&bg_color=0d1117&title_color=FF5A1F&text_color=c9d1d9&locale=pt-br" alt="Linguagens" />
 </p>
 
