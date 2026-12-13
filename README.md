@@ -57,6 +57,7 @@
 
 | Projeto | O que é |
 | --- | --- |
+| **[Smart Camaro](https://github.com/GIPAR/noblecamaro)** | Veículo autônomo de entrega. Direção Ackermann, ROS 2 e Gazebo. |
 | **[NARA](https://github.com/GIPAR/noblenara)** | Primeira cadeira de rodas autônoma do Brasil. Navegação e mapeamento. |
 | **[Waypoint Navigator](https://github.com/pdaugusto/waypoint_navigator)** | Navegação por waypoints com ROS 2 e Nav2. |
 
