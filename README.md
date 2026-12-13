@@ -57,9 +57,12 @@
 
 | Projeto | O que é |
 | --- | --- |
-| **[Smart Camaro](https://github.com/GIPAR/noblecamaro)** | Veículo autônomo de entrega. Direção Ackermann, ROS 2 e Gazebo. |
-| **[NARA](https://github.com/GIPAR/noblenara)** | Primeira cadeira de rodas autônoma do Brasil. Navegação e mapeamento. |
-| **[Waypoint Navigator](https://github.com/pdaugusto/waypoint_navigator)** | Navegação por waypoints com ROS 2 e Nav2. |
+| **[Smart Camaro](https://github.com/GIPAR/noblecamaro)** | Veículo autônomo de entrega. Direção Ackermann, ROS 2 e Gazebo. *(top contributor — ZED 2i, dashboard e simulação)* |
+| **[NARA](https://github.com/GIPAR/noblenara)** | Primeira cadeira de rodas autônoma do Brasil. Navegação, teleop e SLAM. *(contribuidor)* |
+| **[Waypoint Navigator](https://github.com/pdaugusto/waypoint_navigator)** | Missões autônomas por waypoints com ROS 2 e Nav2. |
+| **[Smooth Teleop](https://github.com/pdaugusto/ros2-smooth-teleop)** | Teleoperador ROS 2 com GUI — joystick/teclado, perfis de velocidade e rampa de aceleração. Nasceu na NARA. |
+| **[Depth Viz](https://github.com/pdaugusto/ros2-depth-viz)** | Profundidade ZED (float32) convertida em RGB colorizado para dashboards web. Do Smart Camaro. |
+| **[Noble Config](https://github.com/pdaugusto/noble-config)** | Dashboard que aplica configs da simulação direto no código-fonte, com backup e restauração. |
 
 <br>
 
