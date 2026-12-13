@@ -64,6 +64,7 @@
 | **[Depth Viz](https://github.com/pdaugusto/ros2-depth-viz)** | Profundidade ZED (float32) convertida em RGB colorizado para dashboards web. Do Smart Camaro. |
 | **[Ackermann Tools](https://github.com/pdaugusto/nav2-ackermann-tools)** | Recovery Nav2 pra Ackermann (ré adaptativa / 3 pontos via LIDAR 360°) + footprint dinâmico no costmap. C++. |
 | **[Delivery Router](https://github.com/pdaugusto/room-delivery-router)** | Gera todas as rotas de entrega por salas (24 permutações), avalia com o Nav2 e executa. Mundos Gazebo inclusos. |
+| **[Camaro ESP32](https://github.com/pdaugusto/camaro-esp32-microros)** | Firmware ESP32 + micro-ROS: `/cmd_vel` direto nas pontes H do robô, direção Ackermann e dead-man stop. |
 | **[Noble Config](https://github.com/pdaugusto/noble-config)** | Dashboard que aplica configs da simulação direto no código-fonte, com backup e restauração. |
 | **[ECHOES](https://github.com/pdaugusto/echoes)** | Museu espacial 3D interativo sobre o rover Opportunity · NASA Space Apps 2026. React, Three.js e WebGL. |
 
