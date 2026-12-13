@@ -9,10 +9,6 @@
 </p>
 
 <p align="center">
-  <img src="assets/typing.svg" alt="crio sites · construo sistemas · automatizo com IA · programo robôs" />
-</p>
-
-<p align="center">
   <a href="https://github.com/pdaugusto?tab=repositories"><img src="https://img.shields.io/badge/Repositórios-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="Repositórios" /></a>
   <a href="https://github.com/GIPAR"><img src="https://img.shields.io/badge/GIPAR-0d1117?style=for-the-badge&logo=ros&logoColor=white" alt="GIPAR" /></a>
 </p>
