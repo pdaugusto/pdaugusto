@@ -62,6 +62,8 @@
 | **[Waypoint Navigator](https://github.com/pdaugusto/waypoint_navigator)** | Missões autônomas por waypoints com ROS 2 e Nav2. |
 | **[Smooth Teleop](https://github.com/pdaugusto/ros2-smooth-teleop)** | Teleoperador ROS 2 com GUI — joystick/teclado, perfis de velocidade e rampa de aceleração. Nasceu na NARA. |
 | **[Depth Viz](https://github.com/pdaugusto/ros2-depth-viz)** | Profundidade ZED (float32) convertida em RGB colorizado para dashboards web. Do Smart Camaro. |
+| **[Ackermann Tools](https://github.com/pdaugusto/nav2-ackermann-tools)** | Recovery Nav2 pra Ackermann (ré adaptativa / 3 pontos via LIDAR 360°) + footprint dinâmico no costmap. C++. |
+| **[Delivery Router](https://github.com/pdaugusto/room-delivery-router)** | Gera todas as rotas de entrega por salas (24 permutações), avalia com o Nav2 e executa. Mundos Gazebo inclusos. |
 | **[Noble Config](https://github.com/pdaugusto/noble-config)** | Dashboard que aplica configs da simulação direto no código-fonte, com backup e restauração. |
 | **[ECHOES](https://github.com/pdaugusto/echoes)** | Museu espacial 3D interativo sobre o rover Opportunity · NASA Space Apps 2026. React, Three.js e WebGL. |
 
