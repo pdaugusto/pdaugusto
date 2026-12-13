@@ -57,17 +57,8 @@
 
 | Projeto | O que é |
 | --- | --- |
-| **[Smart Camaro](https://github.com/GIPAR/noblecamaro)** | Veículo autônomo de entrega. Direção Ackermann, ROS 2 e Gazebo. |
 | **[NARA](https://github.com/GIPAR/noblenara)** | Primeira cadeira de rodas autônoma do Brasil. Navegação e mapeamento. |
 | **[Waypoint Navigator](https://github.com/pdaugusto/waypoint_navigator)** | Navegação por waypoints com ROS 2 e Nav2. |
-
-<br>
-
-### 🔥 Agora
-
-- 🐉 **Draken** · agência de sites com identidade, do layout ao deploy
-- 🕴️ **El Patrón** · orquestrador de agentes de IA com cara de jogo em pixel art
-- 🚗 **Smart Camaro** · portando o controle do robô pra ESP32
 
 <br>
 
