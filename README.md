@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&size=16&duration=2800&pause=900&color=FF5A1F&center=true&vCenter=true&width=520&lines=crio+sites+que+vendem;construo+sistemas+e+CRMs;automatizo+tudo+com+IA;programo+robôs+com+ROS+2" alt="crio sites · construo sistemas · automatizo com IA · programo robôs" />
+  <img src="assets/typing.svg" alt="crio sites · construo sistemas · automatizo com IA · programo robôs" />
 </p>
 
 <p align="center">
@@ -74,7 +74,7 @@
 ### 📊 GitHub
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=pdaugusto&show_icons=true&hide_border=true&bg_color=0d1117&title_color=FF5A1F&icon_color=FF5A1F&text_color=c9d1d9&count_private=true&hide_rank=true&locale=pt-br" alt="Estatísticas" />
+  <img height="165" src="https://raw.githubusercontent.com/pdaugusto/pdaugusto/output/stats.svg" alt="Atividade no GitHub" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pdaugusto&layout=compact&hide_border=true&bg_color=0d1117&title_color=FF5A1F&text_color=c9d1d9&locale=pt-br" alt="Linguagens" />
 </p>
 
