@@ -19,7 +19,7 @@
 </p>
 
 <p align="center">
-  <a href="https://drakendesigner.vercel.app"><img src="assets/draken.svg" width="880" alt="Owner da Agência Draken. Sites, catálogos e sistemas web. Conhecer a agência" /></a>
+  <a href="https://drakendesigner.vercel.app"><img src="assets/draken-card.svg" width="440" alt="Owner da Agência Draken. Sites, catálogos e sistemas web." /></a>
 </p>
 
 <br>
