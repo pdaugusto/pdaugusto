@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="165" viewBox="0 0 440 165">
+<style>.t{font:600 16px "Segoe UI",Ubuntu,sans-serif;fill:#FF5A1F}.l{font:500 13px "Segoe UI",Ubuntu,sans-serif;fill:#c9d1d9}.v{font:700 13px "Segoe UI",Ubuntu,sans-serif;fill:#fff}.big{font:800 40px "Segoe UI",Ubuntu,sans-serif;fill:#FF5A1F}.s{font:500 11px "Segoe UI",Ubuntu,sans-serif;fill:#8b949e}</style>
+<rect width="440" height="165" rx="6" fill="#0d1117"/>
+<text class="t" x="22" y="34">Atividade no GitHub</text>
+<circle cx="27" cy="62" r="3" fill="#FF5A1F"/>
+<text class="l" x="38" y="66">Contribuições no último ano</text>
+<text class="v" x="250" y="66" text-anchor="end">555</text>
+<circle cx="27" cy="86" r="3" fill="#FF5A1F"/>
+<text class="l" x="38" y="90">Pull requests</text>
+<text class="v" x="250" y="90" text-anchor="end">5</text>
+<circle cx="27" cy="110" r="3" fill="#FF5A1F"/>
+<text class="l" x="38" y="114">Repositórios públicos</text>
+<text class="v" x="250" y="114" text-anchor="end">11</text>
+<circle cx="27" cy="134" r="3" fill="#FF5A1F"/>
+<text class="l" x="38" y="138">Estrelas</text>
+<text class="v" x="250" y="138" text-anchor="end">2</text>
+<line x1="285" y1="52" x2="285" y2="140" stroke="#30363d"/>
+<text class="big" x="362" y="104" text-anchor="middle">563</text>
+<text class="s" x="362" y="126" text-anchor="middle">contribuições</text>
+</svg>
